@@ -126,7 +126,6 @@ export default class extends Document {
           <meta name="msapplication-TileColor" content="#ffffff" />
           <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
           <meta name="theme-color" content="#ffffff" />
-          <script data-goatcounter="/goat" async src="/count.js"></script>
           <script defer src="https://hello.notflix.us/hello.js" data-website-id="c89af3c8-c94d-4e40-beca-442338144604"></script>
         </Head>
         <body>
